@@ -21,8 +21,8 @@ function createBot() {
       username: config['bot-account']['username'],
       password: config['bot-account']['password'],
       auth: config['bot-account']['type'],
-      host: config.server.ip,
-      port: config.server.port,
+      host: 'LOFYMB.aternos.me',
+      port: 41812,
       version: config.server.version,
    });
 
